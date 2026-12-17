@@ -720,7 +720,3 @@ Throughout the exercise, I practiced:
 **Result:** Flag retrieved.
 
 ---
-
-*Personal lab documentation for hands-on learning in Pentesting, Offensive Security, and Red Team operations.*
-
-*Documentação pessoal de estudos práticos em Pentest, Offensive Security e operações de Red Team.*
